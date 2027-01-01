@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: site19-official
+    env: node
+    plan: free
+    buildCommand: "npm install"
+    startCommand: "node server.js"
+    envVars:
+      - key: ADMIN_TOKEN
+        value: site19-admin-2027

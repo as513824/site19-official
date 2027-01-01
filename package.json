@@ -1,0 +1,13 @@
+{
+  "name": "site19-official",
+  "version": "1.0.0",
+  "description": "站点19 官方动态网站（支持文件上传/下载）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "multer": "^2.0.1"
+  }
+}
