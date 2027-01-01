@@ -6,150 +6,79 @@
 <meta name="theme-color" content="#080a09">
 <title>站点19 · 官方网站</title>
 <style>
-:root{--bg:#080a09;--bg2:#0b0e0c;--panel:#101613;--panel2:#151d18;--line:#24312a;--line2:#33443a;--txt:#c9d6cd;--dim:#74877c;--dim2:#48584f;--red:#c9182b;--red2:#8a0f1d;--amber:#d7a13a;--cyan:#3fa9a3;--mono:ui-monospace,"SF Mono",Menlo,Consolas,"Courier New",monospace}
+:root{--bg:#080a09;--panel:#101613;--line:#24312a;--line2:#33443a;--txt:#c9d6cd;--dim:#74877c;--red:#c9182b;--amber:#d7a13a;--cyan:#3fa9a3;--mono:ui-monospace,"SF Mono",Menlo,Consolas,"Courier New",monospace}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;padding:0;background:var(--bg);color:var(--txt);font-family:var(--mono);line-height:1.6;scroll-behavior:smooth}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--txt);font-family:var(--mono);line-height:1.6}
 body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:9;background:repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 1px,transparent 1px 3px);opacity:.5}
 a{color:var(--cyan);text-decoration:none}
 .wrap{max-width:920px;margin:0 auto;padding:0 18px}
-/* 导航 */
-.nav{position:sticky;top:0;z-index:20;background:rgba(8,10,9,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{position:sticky;top:0;z-index:20;background:rgba(8,10,9,.9);border-bottom:1px solid var(--line)}
 .nav-in{max-width:920px;margin:0 auto;padding:0 18px;display:flex;align-items:center;gap:14px;height:52px}
 .nav .brand{font-size:13px;letter-spacing:3px;color:#fff;display:flex;align-items:center;gap:8px}
 .nav .brand i{color:var(--red);font-style:normal;font-size:16px}
 .nav .links{margin-left:auto;display:flex;gap:14px}
 .nav .links a{font-size:11px;color:var(--dim);letter-spacing:1px}
-.nav .links a:hover{color:var(--txt)}
-/* Hero */
 .hero{text-align:center;padding:72px 0 52px;border-bottom:1px solid var(--line)}
 .seal{width:92px;height:92px;margin:0 auto 20px;border:2px solid var(--red);border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 0 36px rgba(201,24,43,.35);animation:pulse 3s infinite}
-.seal b{font-size:30px;color:var(--red);letter-spacing:-2px}
+.seal b{font-size:30px;color:var(--red)}
 @keyframes pulse{0%,100%{box-shadow:0 0 22px rgba(201,24,43,.25)}50%{box-shadow:0 0 40px rgba(201,24,43,.5)}}
-h1{font-size:34px;letter-spacing:8px;margin:0 0 10px;color:#fff;font-weight:700}
+h1{font-size:34px;letter-spacing:8px;margin:0 0 10px;color:#fff}
 .motto{font-size:14px;letter-spacing:7px;color:var(--red);margin:0 0 16px;white-space:nowrap}
 .sub{font-size:11px;color:var(--dim);letter-spacing:2px}
 .actions{margin-top:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-block;padding:12px 24px;border:1px solid var(--line2);color:var(--txt);font-size:12px;letter-spacing:2px;background:var(--panel);cursor:pointer;font-family:var(--mono)}
+.btn{display:inline-block;padding:12px 24px;border:1px solid var(--line2);color:var(--txt);font-size:12px;letter-spacing:2px;background:var(--panel)}
 .btn.primary{background:#6d1420;border-color:#8a1b2b;color:#fff}
-.btn.small{padding:7px 12px;font-size:10px}
-.btn:hover{opacity:.9}
-/* Stats */
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding:34px 0}
-.stat{background:var(--panel);border:1px solid var(--line);padding:16px;text-align:center}
-.stat .v{font-size:22px;color:#fff;letter-spacing:2px}
-.stat .k{font-size:10px;color:var(--dim);letter-spacing:2px;margin-top:4px}
-@media(min-width:640px){.stats{grid-template-columns:repeat(4,1fr)}}
-/* Sections */
 .section{padding:40px 0;border-bottom:1px solid var(--line)}
-h2{font-size:16px;letter-spacing:4px;color:#fff;margin:0 0 16px;font-weight:600}
+h2{font-size:16px;letter-spacing:4px;color:#fff;margin:0 0 16px}
 h2::before{content:"▣ ";color:var(--red)}
 .grid{display:grid;grid-template-columns:1fr;gap:12px}
 @media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
-.card{background:var(--panel);border:1px solid var(--line);padding:16px 18px}
-.card h3{font-size:13px;color:#eef4ee;margin:0 0 8px;letter-spacing:1px}
+.card{background:var(--panel);border:1px solid var(--line);padding:16px 18px;margin-bottom:10px}
+.card h3{font-size:13px;color:#eef4ee;margin:0 0 8px}
 .card p{font-size:11.5px;color:var(--dim);margin:0;line-height:1.9}
-.badge{display:inline-block;font-size:9px;letter-spacing:2px;padding:3px 8px;border:1px solid var(--line2);color:var(--amber);margin-bottom:10px}
-/* Download */
-.search{width:100%;background:#0a100d;border:1px solid var(--line2);color:var(--txt);padding:10px 12px;font-family:var(--mono);font-size:12px;margin-bottom:14px}
 .file{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line2)}
 .file .ic{width:34px;height:34px;flex:0 0 auto;border:1px solid var(--line2);display:flex;align-items:center;justify-content:center;color:var(--cyan);font-size:14px}
 .file .info{flex:1;min-width:0}
 .file .t{font-size:12.5px;color:#eef4ee;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .file .m{font-size:10px;color:var(--dim);margin-top:3px}
-.file .dl{flex:0 0 auto}
-/* Admin */
-input,textarea{width:100%;background:#0a100d;border:1px solid var(--line2);color:var(--txt);padding:10px;font-family:var(--mono);font-size:12px;margin-bottom:10px}
-label{font-size:11px;color:var(--dim);display:block;margin-bottom:4px}
-.admin{display:none}
-/* FAQ */
-.faq .card{margin-bottom:10px}
-.faq h3{color:var(--amber)}
-/* Footer */
 .footer{padding:30px 0 70px;text-align:center;font-size:10px;color:var(--dim);letter-spacing:2px}
 .footer .wh{margin-top:8px;color:#7d6b9c}
-.note{font-size:10.5px;color:var(--amber);margin-top:8px}
 .empty{color:var(--dim);font-size:12px;padding:20px 0;text-align:center}
+.note{font-size:10.5px;color:var(--amber);margin-top:10px}
 </style>
 </head>
 <body>
-
-<nav class="nav">
-  <div class="nav-in">
-    <div class="brand"><i>◈</i>SITE-19</div>
-    <div class="links">
-      <a href="#about">关于</a>
-      <a href="#download">下载</a>
-      <a href="#admin">管理</a>
-      <a href="#faq">FAQ</a>
-    </div>
-  </div>
-</nav>
-
+<nav class="nav"><div class="nav-in"><div class="brand"><i>◈</i>SITE-19</div><div class="links"><a href="#about">关于</a><a href="#download">下载</a></div></div></nav>
 <div class="wrap">
   <header class="hero">
     <div class="seal"><b>19</b></div>
     <h1>站点19</h1>
     <p class="motto">收容 · 控制 · 保护</p>
     <p class="sub">SITE-19 · 收容数据库 · 官方网站</p>
-    <div class="actions">
-      <a class="btn primary" href="#download">进入下载中心</a>
-      <a class="btn" href="#about">了解项目</a>
-    </div>
+    <div class="actions"><a class="btn primary" href="#download">进入下载中心</a><a class="btn" href="#about">了解项目</a></div>
   </header>
-
-  <section class="stats">
-    <div class="stat"><div class="v">4000+</div><div class="k">收容物档案</div></div>
-    <div class="stat"><div class="v">87</div><div class="k">机动特遣队</div></div>
-    <div class="stat"><div class="v">46</div><div class="k">相关组织</div></div>
-    <div class="stat"><div class="v">24/7</div><div class="k">离线可访问</div></div>
-  </section>
 
   <section class="section" id="about">
     <h2>项目简介</h2>
-    <div class="card">
-      <p>「站点19」是一份基于 SCP 基金会设定制作的沉浸式离线档案终端。以移动端为设计基准，包含收容物全库、机动特遣队、相关组织、部门、世界观、异常地图、AIC 对话与影像档案等模块。内容遵循 CC BY-SA 3.0，仅用于同人展示与科普。</p>
-    </div>
+    <div class="card"><p>「站点19」是一份基于 SCP 基金会设定制作的沉浸式离线档案终端，包含收容物全库、机动特遣队、相关组织、部门、世界观、异常地图、AIC 对话与影像档案。本页为官方站点，提供软件下载。</p></div>
   </section>
 
   <section class="section">
     <h2>核心功能</h2>
     <div class="grid">
-      <div class="card"><h3>▣ 收容物全库</h3><p>数千份 SCP / SCP-CN 档案，支持编号、名称与特征检索，附带威胁等级标记。</p></div>
-      <div class="card"><h3>⛨ 机动特遣队</h3><p>87 支 MTF 部队档案、系列背景、职能说明与影像资料整合。</p></div>
-      <div class="card"><h3>◈ 相关组织</h3><p>混沌分裂者、GOC、蛇之手等组织档案与影像，按敌对/中立/合作分类。</p></div>
-      <div class="card"><h3>◈ 世界异常地图</h3><p>全球异常信号定位、威胁等级展示与实时简报。</p></div>
-      <div class="card"><h3>✦ AIC 终端</h3><p>与站点 AIC「EVE」对话，支持档案检索、每日情报与彩蛋指令。</p></div>
-      <div class="card"><h3>▤ 影像链接库</h3><p>全站 B 站视频按分类归集，支持播放与复制链接。</p></div>
+      <div class="card"><h3>▣ 收容物全库</h3><p>数千份 SCP / SCP-CN 档案，支持检索。</p></div>
+      <div class="card"><h3>⛨ 机动特遣队</h3><p>87 支 MTF 部队档案与影像。</p></div>
+      <div class="card"><h3>◈ 相关组织</h3><p>混沌分裂者、GOC、蛇之手等。</p></div>
+      <div class="card"><h3>◈ 世界异常地图</h3><p>全球异常信号与威胁等级。</p></div>
+      <div class="card"><h3>✦ AIC 终端</h3><p>与站点 AIC「EVE」对话。</p></div>
+      <div class="card"><h3>▤ 影像链接库</h3><p>全站 B 站视频分类归集。</p></div>
     </div>
   </section>
 
   <section class="section" id="download">
     <h2>下载中心</h2>
-    <input class="search" id="search" placeholder="搜索文件…">
-    <div id="fileList"><div class="empty">正在加载文件列表…</div></div>
-  </section>
-
-  <section class="section admin" id="adminPanel">
-    <h2 id="admin">管理上传</h2>
-    <div class="card">
-      <label>管理口令</label>
-      <input id="token" type="password" placeholder="输入上传口令">
-      <label>标题</label>
-      <input id="title" placeholder="例如：站点19 v11 安装包">
-      <label>说明（可选）</label>
-      <input id="desc" placeholder="版本号或一句话说明">
-      <label>选择文件</label>
-      <input id="file" type="file">
-      <button class="btn primary small" style="margin-top:8px" onclick="uploadFile()">上传文件</button>
-      <div class="note" id="upMsg"></div>
-    </div>
-  </section>
-
-  <section class="section faq" id="faq">
-    <h2>常见问题</h2>
-    <div class="card"><h3>这是什么？</h3><p>「站点19」是一个 SCP 基金会题材的同人档案应用，供移动端离线阅读与浏览。</p></div>
-    <div class="card"><h3>内容是否官方？</h3><p>不是官方产品。档案内容来自 SCP 基金会中文分部，遵循 CC BY-SA 3.0。</p></div>
-    <div class="card"><h3>如何下载软件？</h3><p>在「下载中心」找到对应文件，点击「下载」即可。</p></div>
+    <div id="fileList"><div class="empty">正在加载下载列表…</div></div>
+    <div class="note" id="note"></div>
   </section>
 
   <footer class="footer">
@@ -158,43 +87,20 @@ label{font-size:11px;color:var(--dim);display:block;margin-bottom:4px}
     <div class="wh">制作者也是个战锤迷 · For the Emperor</div>
   </footer>
 </div>
-
 <script>
+var REPO='as513824/site19-official';
 function fmtSize(n){ if(!n) return '0 B'; var i=Math.floor(Math.log(n)/Math.log(1024)); return (n/Math.pow(1024,i)).toFixed(1)+' '+['B','KB','MB','GB'][i]; }
 function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
-function showAdmin(){ document.getElementById('adminPanel').style.display='block'; document.getElementById('adminPanel').scrollIntoView({behavior:'smooth'}); }
-function icFor(name){ var n=String(name||'').toLowerCase(); if(/\.(apk|ipa)$/.test(n)) return '📦'; if(/\.(zip|rar|7z)$/.test(n)) return '🗜️'; if(/\.(mp4|mov|mkv)$/.test(n)) return '🎬'; if(/\.(mp3|wav|ogg)$/.test(n)) return '🎵'; if(/\.(png|jpe?g|gif|webp)$/.test(n)) return '🖼️'; if(/\.(pdf|docx?|txt|md)$/.test(n)) return '📄'; return '📁'; }
-var ALL_FILES=[];
-function loadFiles(){
-  fetch('/api/files').then(function(r){ return r.json(); }).then(function(d){
-    ALL_FILES=d.files||[];
-    renderFiles();
-  }).catch(function(){ document.getElementById('fileList').innerHTML='<div class="empty">加载失败，请确认服务已启动。</div>'; });
-}
-function renderFiles(){
-  var q=(document.getElementById('search').value||'').trim().toLowerCase();
-  var list=ALL_FILES.filter(function(f){ return !q || (f.title+' '+(f.desc||'')).toLowerCase().indexOf(q)>=0; });
+function icFor(n){ n=String(n||'').toLowerCase(); if(/\.(apk|ipa)$/.test(n)) return '📦'; if(/\.(zip|rar|7z)$/.test(n)) return '🗜️'; if(/\.(mp4|mov|mkv)$/.test(n)) return '🎬'; if(/\.(png|jpe?g|gif|webp)$/.test(n)) return '🖼️'; return '📁'; }
+fetch('https://api.github.com/repos/'+REPO+'/releases').then(function(r){ return r.json(); }).then(function(rels){
+  var assets=[];
+  (rels||[]).forEach(function(rel){ (rel.assets||[]).forEach(function(a){ assets.push({name:a.name,size:a.size,url:a.browser_download_url,time:a.created_at,label:rel.name||rel.tag_name}); }); });
   var box=document.getElementById('fileList');
-  if(!list.length){ box.innerHTML='<div class="empty">'+(q?'没有匹配的文件':'暂无下载文件，等待管理员上传。')+'</div>'; return; }
-  box.innerHTML=list.map(function(f){
-    return '<div class="file"><div class="ic">'+icFor(f.name||f.title)+'</div><div class="info"><div class="t">'+esc(f.title)+'</div><div class="m">'+fmtSize(f.size)+' · '+esc(f.desc||'无说明')+' · '+esc((f.time||'').slice(0,10))+'</div></div><a class="btn small dl" href="/download/'+encodeURIComponent(f.id)+'">下载</a></div>';
+  if(!assets.length){ box.innerHTML='<div class="empty">暂无下载文件。管理员在 GitHub Releases 上传后会自动显示在这里。</div>'; return; }
+  box.innerHTML=assets.map(function(f){
+    return '<div class="file"><div class="ic">'+icFor(f.name)+'</div><div class="info"><div class="t">'+esc(f.name)+'</div><div class="m">'+fmtSize(f.size)+' · '+esc(f.label)+'</div></div><a class="btn" style="padding:7px 12px;font-size:10px" href="'+esc(f.url)+'">下载</a></div>';
   }).join('');
-}
-document.getElementById('search').addEventListener('input', renderFiles);
-function uploadFile(){
-  var token=document.getElementById('token').value;
-  var file=document.getElementById('file').files[0];
-  var title=document.getElementById('title').value;
-  var desc=document.getElementById('desc').value;
-  var msg=document.getElementById('upMsg');
-  if(!file){ msg.textContent='请先选择文件'; return; }
-  var fd=new FormData(); fd.append('token',token); fd.append('file',file); fd.append('title',title); fd.append('desc',desc);
-  fetch('/api/upload',{method:'POST',body:fd}).then(function(r){ return r.json(); }).then(function(d){
-    if(d.ok){ msg.textContent='上传成功'; document.getElementById('file').value=''; document.getElementById('title').value=''; document.getElementById('desc').value=''; loadFiles(); }
-    else { msg.textContent='上传失败：'+(d.error||'未知错误'); }
-  }).catch(function(e){ msg.textContent='上传失败：'+e.message; });
-}
-loadFiles();
+}).catch(function(){ document.getElementById('fileList').innerHTML='<div class="empty">加载失败，请稍后刷新。</div>'; });
 </script>
 </body>
 </html>
